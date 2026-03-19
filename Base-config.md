@@ -9,6 +9,7 @@ search_url = "https://google.com/search?q=%s"
 haptic_feedback = false
 show_trayicon = true
 log_path = "/tmp/rustcast.log"
+search_dirs = [ "~/Documents", "~/Downloads", "~/Desktop" ]
 ```
 
 ### Toggle Hotkey & Clipboard Hotkey:
@@ -43,4 +44,6 @@ This is if you don't want the menubar icon, you can choose to disable the RustCa
 ### Log Path
 My recommendation is not to touch this if possible. However, it simply means where the logs are stored. By default its stored in your `/tmp/rustcast.log`
 
+### Search dirs
+This defines which directories / folders rustcast should search in the file search feature. 
 
