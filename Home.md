@@ -28,7 +28,7 @@ placeholder = "Time to be productive!"
 search_url = "https://google.com/search?q=%s"
 haptic_feedback = false
 show_trayicon = true
-shells = []
+shells = [] # remove this line if you want shell commands to work
 log_path = "/tmp/rustcast.log"
 
 [buffer_rules]
@@ -43,6 +43,8 @@ show_icons = true
 show_scroll_bar = true
 
 [modes]
+
+[aliases]
 ```
 
 
